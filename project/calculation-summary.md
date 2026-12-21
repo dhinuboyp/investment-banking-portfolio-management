@@ -27,8 +27,8 @@ If the invested shares as a group were to change by a hypothetical percentage, w
 
 | Change in invested share value | Approximate portfolio value | Profit / (loss) |
 |---:|---:|---:|
-| −10% | ₹90,148.85 | (₹9,851.15) |
-| +5% | ₹98,176.10 | (₹1,823.90) |
-| +10% | ₹1,02,848.16 | ₹2,848.16 |
+| −10% | ₹90,649.90 | (₹9,350.10) |
+| +5% | ₹1,04,675.05 | ₹4,675.05 |
+| +10% | ₹1,09,350.11 | ₹9,350.11 |
 
 These are simplified sensitivity scenarios, not expected returns or forecasts. They exclude dividends, fees, taxes and changes in cash interest. Replace the illustrative share prices with verified prices and rerun the script before final submission.
